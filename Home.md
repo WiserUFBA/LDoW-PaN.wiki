@@ -1,4 +1,4 @@
-<h1>RDFaLiveExtension tool: a Tutorial for presentation and navigation</h1>
+<h1>RDFaLiveExtension tool: a Tutorial for presentation and navigation.</h1>
 
 <p>The main goal of the RDFaLiveExtension tool is to support friendly PRESENTATION and NAVIGATION over RDF (Linked Data) embedded in HMTL pages.</p>
 
